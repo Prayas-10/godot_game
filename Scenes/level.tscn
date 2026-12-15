@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b1xvbou2p80ju"]
+
+[ext_resource type="Texture2D" uid="uid://24h347s5x10j" path="res://icon.svg" id="1_k5f4k"]
+[ext_resource type="PackedScene" uid="uid://c4oj1fb8ngni7" path="res://Scenes/player.tscn" id="1_tumq0"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_7n77a"]
+
+[node name="Level" type="Node2D" unique_id=1345410192]
+position = Vector2(293, 295)
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1239391560]
+position = Vector2(73.999985, -72.000015)
+scale = Vector2(10.08203, 4.6132813)
+texture = ExtResource("1_k5f4k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1271098138]
+position = Vector2(164, 63)
+shape = SubResource("WorldBoundaryShape2D_7n77a")
+
+[node name="player" parent="." unique_id=1157718801 instance=ExtResource("1_tumq0")]
+position = Vector2(-9, -2)
